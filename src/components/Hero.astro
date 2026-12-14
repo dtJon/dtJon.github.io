@@ -1,0 +1,26 @@
+---
+import stops from '../data/stops.json';
+---
+<header class="hero band">
+  <div class="in">
+    <div>
+      <h1>Jon Lind</h1>
+      <p class="role">Developer, architect and product manager. I listen closely to customers, then build what helps them succeed.</p>
+      <p class="lede">I have been writing software for more than twenty years and working with ServiceNow for twelve: as the buyer who chose it, the consultant who implemented it for Fortune 500 companies, and now the product manager for its AI development tools. Off the clock, I still build apps just for the fun of it.</p>
+      <div class="links"><a class="btn solid" href="#built">See what I've built</a><a class="btn" href="https://github.com/jon-lind-sn">GitHub</a><a class="btn" href="https://www.linkedin.com/in/jonthearchitect/">LinkedIn</a></div>
+    </div>
+    <svg class="loop" viewBox="-110 0 820 540" role="img" aria-labelledby="lt">
+      <title id="lt">A transit-style loop of the software development lifecycle: plan, design, build, test, release and operate, each stop linked to Jon's work at that stage.</title>
+      <defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e3b23c"/></marker></defs>
+      <circle cx="300" cy="260" r="190" fill="none" stroke="#00301b" stroke-width="26"/>
+      <circle cx="300" cy="260" r="190" fill="none" stroke="#fff" stroke-width="14"/>
+      <path d="M300 112 A148 148 0 0 1 448 260" fill="none" stroke="#e3b23c" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round" marker-end="url(#ah)"/>
+      <path d="M300 408 A148 148 0 0 1 152 260" fill="none" stroke="#e3b23c" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round" marker-end="url(#ah)"/>
+      <text x="300" y="252" text-anchor="middle" style="font:700 46px Fraunces,Georgia,serif;fill:#e3b23c">SDLC</text>
+      <text x="300" y="284" text-anchor="middle" class="sb" style="font-size:15px">idea to production, and around again</text>
+      <g id="stops">{stops.map((p) => (
+        <a href={p.href}><circle cx={p.x} cy={p.y} r="17" fill="#fff" stroke="#004225" stroke-width="7"/><text class="st" x={p.labelX} y={p.labelY} text-anchor={p.anchor}>{p.name}</text><text class="sb" x={p.labelX} y={p.labelY + 20} text-anchor={p.anchor}>{p.subtitle}</text></a>
+      ))}</g>
+    </svg>
+  </div>
+</header>

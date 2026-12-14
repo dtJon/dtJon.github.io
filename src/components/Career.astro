@@ -1,0 +1,19 @@
+---
+import jobs from '../data/jobs.json';
+
+const first = 2000;
+const last = 2027; // right edge of the chart; a job with "end": null runs to here
+const ticks = [2000, 2005, 2010, 2015, 2020, 2025];
+const pct = (v: number) => Number((((v - first) / (last - first)) * 100).toFixed(2));
+const barClass: Record<string, string> = { product: 'hot', consulting: 'sn', engineering: '' };
+---
+<section class="career band" id="resume">
+  <div class="in">
+    <div class="head"><h2>Career</h2><p>Developer first, then architect, then product manager. I still use all three every week.</p></div>
+    <div class="job ax"><div></div><div class="track" id="axis">{ticks.map((y) => <span style={`left:${pct(y)}%`}>{y}</span>)}</div></div>
+    <div id="jobs">{jobs.map((j) => (
+      <div class="job"><div><b>{j.company}</b><small>{j.role}</small></div><div class="track"><div class:list={['span', barClass[j.kind]]} style={`left:${pct(j.start)}%;width:${(pct(j.end ?? last) - pct(j.start)).toFixed(2)}%`}></div></div></div>
+    ))}</div>
+    <div class="legend"><span><i style="background:var(--g)"></i>ServiceNow, product</span><span><i style="background:var(--gold)"></i>ServiceNow, consulting and architecture</span><span><i style="background:var(--mute);opacity:.3"></i>Software engineering</span></div>
+  </div>
+</section>

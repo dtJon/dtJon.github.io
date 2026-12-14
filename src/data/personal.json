@@ -1,0 +1,17 @@
+[
+  {
+    "repo": "strike-alerts",
+    "title": "Strike Alerts platform",
+    "description": "The production mono-repo behind the lightning app: front end and back end."
+  },
+  {
+    "repo": "bagalicious",
+    "title": "Bagalicious",
+    "description": "A fun grocery-store bagging game, built in Godot."
+  },
+  {
+    "repo": "cacs",
+    "title": "Colorado Arts and Crafts Society",
+    "description": "The society's website."
+  }
+]

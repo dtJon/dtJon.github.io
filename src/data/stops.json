@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Plan",
+    "subtitle": "Voice of the customer",
+    "href": "#resume",
+    "x": 300,
+    "y": 70,
+    "labelX": 300,
+    "labelY": 18,
+    "anchor": "middle"
+  },
+  {
+    "name": "Design",
+    "subtitle": "AI proof-of-concept skill",
+    "href": "https://github.com/jon-lind-sn/servicenow-poc",
+    "x": 465,
+    "y": 165,
+    "labelX": 491,
+    "labelY": 163,
+    "anchor": "start"
+  },
+  {
+    "name": "Build",
+    "subtitle": "Now SDK and Fluent",
+    "href": "https://www.servicenow.com/community/developer-blog/introduction-of-fluent-servicenow-ide-and-servicenow-sdk/ba-p/3016046",
+    "x": 465,
+    "y": 355,
+    "labelX": 491,
+    "labelY": 353,
+    "anchor": "start"
+  },
+  {
+    "name": "Test",
+    "subtitle": "ATF and Test Agent",
+    "href": "https://github.com/jon-lind-sn/atf-adder",
+    "x": 300,
+    "y": 450,
+    "labelX": 300,
+    "labelY": 494,
+    "anchor": "middle"
+  },
+  {
+    "name": "Release",
+    "subtitle": "ReleaseOps quality gates",
+    "href": "https://www.servicenow.com/community/servicenow-ai-platform-articles/quality-gates-in-action-using-releaseops-and-automated-test/ta-p/3455615",
+    "x": 135,
+    "y": 355,
+    "labelX": 109,
+    "labelY": 353,
+    "anchor": "end"
+  },
+  {
+    "name": "Operate",
+    "subtitle": "CI/CD and clone tooling",
+    "href": "https://github.com/jon-lind-sn/bulk-store-app-converter",
+    "x": 135,
+    "y": 165,
+    "labelX": 109,
+    "labelY": 163,
+    "anchor": "end"
+  }
+]

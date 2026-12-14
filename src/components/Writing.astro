@@ -1,0 +1,67 @@
+---
+import articles from '../data/articles.json';
+
+interface Article {
+  title: string;
+  url: string;
+  date: string; // YYYY-MM-DD, YYYY-MM, or '' (shown as "Video")
+  topic: string;
+  tags: string[];
+  views?: number;
+  featured?: boolean;
+  repo?: string;
+  summary: string;
+}
+
+const all: Article[] = articles;
+const topics = ['All', ...new Set(all.map((a) => a.topic))];
+const rows = [...all].sort((a, b) => (b.date || '0').localeCompare(a.date || '0'));
+const num = (n: number) => n.toLocaleString('en-US');
+const fmt = (date: string) => {
+  if (!date) return 'Video';
+  const [y, m, d] = date.split('-').map(Number);
+  return new Date(y, m - 1, d || 1).toLocaleDateString(
+    'en-US',
+    d ? { month: 'short', day: 'numeric', year: 'numeric' } : { month: 'short', year: 'numeric' },
+  );
+};
+---
+<section class="sn band" id="writing">
+  <div class="in">
+    <div class="head"><h2>Writing</h2><p>Tutorials and field notes from the ServiceNow Community. Each entry is a short summary with a link to the original post.</p></div>
+    <div class="feat" id="feat" style="margin-bottom:48px">{all.filter((a) => a.featured).map((a) => (
+      <a class="fc" href={a.url}><span class="k">{a.topic}</span><h3>{a.title}</h3><p>{a.summary}</p><span class="m"><span>{a.views && `${num(a.views)} views`}</span><span>{a.repo ? 'Post and repo' : 'Read the post'}</span></span></a>
+    ))}</div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by topic">{topics.map((t) => (
+      <button class="chip" type="button" data-t={t} aria-pressed={t === 'All' ? 'true' : 'false'}>{t}<small>{t === 'All' ? all.length : all.filter((a) => a.topic === t).length}</small></button>
+    ))}</div>
+    <div class="list" id="list">{rows.map((a) => (
+      <a class="row" href={a.url} data-topic={a.topic}><time>{fmt(a.date)}</time><div><h3>{a.title}{a.featured && <span class="badge">Featured</span>}</h3><p>{a.summary}</p><div class="t">{a.tags.map((g) => <span>{g}</span>)}{a.repo && <span>has repo</span>}</div></div><div class="v">{a.views && num(a.views)}{a.views && <small>views</small>}</div></a>
+    ))}</div>
+    <p class="note">Showing the posts catalogued so far. The full set of 63 posts is still being collected.</p>
+  </div>
+</section>
+
+<noscript><style>#chips{display:none}</style></noscript>
+
+<script>
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('#chips .chip')];
+  const rows = [...document.querySelectorAll<HTMLElement>('#list .row')];
+
+  const show = (topic: string) => {
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.t === topic)));
+    rows.forEach((r) => { r.hidden = topic !== 'All' && r.dataset.topic !== topic; });
+  };
+
+  // Storage can be blocked by the browser; the filter still works without it.
+  try {
+    const saved = localStorage.getItem('jl-topic');
+    if (saved && chips.some((c) => c.dataset.t === saved)) show(saved);
+  } catch {}
+
+  chips.forEach((c) => c.addEventListener('click', () => {
+    const topic = c.dataset.t!;
+    try { localStorage.setItem('jl-topic', topic); } catch {}
+    show(topic);
+  }));
+</script>

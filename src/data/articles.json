@@ -1,0 +1,134 @@
+[
+  {
+    "title": "Introduction of Fluent, ServiceNow IDE and ServiceNow SDK",
+    "url": "https://www.servicenow.com/community/developer-blog/introduction-of-fluent-servicenow-ide-and-servicenow-sdk/ba-p/3016046",
+    "date": "2024-08-12",
+    "topic": "Now SDK and Fluent",
+    "tags": [
+      "fluent",
+      "now-sdk",
+      "servicenow-ide"
+    ],
+    "views": 19661,
+    "featured": true,
+    "summary": "A ground-up primer on Fluent, the TypeScript-based way to define ServiceNow metadata as code, and the IDE and SDK that build and deploy it. Updated since publication: OAuth is now supported."
+  },
+  {
+    "title": "Setting Up CI/CD with GitHub Actions, Now-SDK and App Repo",
+    "url": "https://www.servicenow.com/community/app-engine-blog/setting-up-ci-cd-with-github-actions-now-sdk-and-app-repo/ba-p/3599417",
+    "date": "2026-09-17",
+    "topic": "CI/CD and Pipelines",
+    "tags": [
+      "github-actions",
+      "now-sdk",
+      "app-repo",
+      "atf"
+    ],
+    "views": 1627,
+    "featured": true,
+    "repo": "https://github.com/jon-lind-sn/dev-passport-brazil",
+    "summary": "Builds a complete GitHub Actions pipeline for a scoped ServiceNow app: validate pull requests, run ATF suites, and publish to the App Repo with the Now SDK."
+  },
+  {
+    "title": "Add an Existing ATF Test or Suite to an Update Set",
+    "url": "https://www.servicenow.com/community/app-engine-articles/add-an-existing-atf-test-or-suite-to-an-update-set/ta-p/3602562",
+    "date": "2026-09-25",
+    "topic": "ATF and Testing",
+    "tags": [
+      "atf",
+      "update-sets"
+    ],
+    "views": 620,
+    "featured": true,
+    "repo": "https://github.com/jon-lind-sn/atf-adder",
+    "summary": "ATF tests created earlier never land in your update set on their own. This open-source helper adds a test or suite, with its dependencies, to the current update set."
+  },
+  {
+    "title": "Setting up CI/CD With GitHub Actions, Now-SDK and Update Sets",
+    "url": "https://www.servicenow.com/community/app-engine-blog/setting-up-ci-cd-with-github-actions-now-sdk-and-update-sets/ba-p/3612834",
+    "date": "2026-10-21",
+    "topic": "CI/CD and Pipelines",
+    "tags": [
+      "github-actions",
+      "now-sdk",
+      "update-sets"
+    ],
+    "views": 642,
+    "repo": "https://github.com/jon-lind-sn/update-set-cicd",
+    "summary": "For teams still shipping with update sets: build Fluent apps in GitHub Actions and promote update sets from TEST to PROD behind an approval gate."
+  },
+  {
+    "title": "Set Up OAuth Client Credentials for the ServiceNow SDK",
+    "url": "https://www.servicenow.com/community/app-engine-articles/set-up-oauth-client-credentials-for-the-servicenow-sdk/ta-p/3612659",
+    "date": "2026-10-21",
+    "topic": "CI/CD and Pipelines",
+    "tags": [
+      "now-sdk",
+      "oauth"
+    ],
+    "views": 143,
+    "summary": "Step-by-step OAuth client-credentials setup so the ServiceNow SDK can authenticate from a pipeline without a user password."
+  },
+  {
+    "title": "How to Pull latest from Git in ServiceNow Studio after Converting to Fluent and Modern Git",
+    "url": "https://www.servicenow.com/community/app-engine-articles/how-to-pull-latest-from-git-in-servicenow-studio-after/ta-p/3609965",
+    "date": "2026-10-13",
+    "topic": "Now SDK and Fluent",
+    "tags": [
+      "fluent",
+      "git",
+      "studio"
+    ],
+    "views": 296,
+    "summary": "After an app moves to Fluent and modern Git, the familiar Studio pull behaves differently. Here is the sequence that brings the instance back in line with the repo."
+  },
+  {
+    "title": "\"At or after\" filter stopped working on VTB",
+    "url": "https://www.servicenow.com/community/sysadmin-forum/quot-at-or-after-quot-filter-stopped-working-on-vtb/td-p/3620782",
+    "date": "2026-11-12",
+    "topic": "Admin Tips",
+    "tags": [
+      "vtb",
+      "filters"
+    ],
+    "views": 614,
+    "summary": "Diagnoses why an \"at or after\" date condition stopped filtering a Visual Task Board, and the workaround that restores it."
+  },
+  {
+    "title": "Quality Gates in Action using ReleaseOps and ATF",
+    "url": "https://www.servicenow.com/community/servicenow-ai-platform-articles/quality-gates-in-action-using-releaseops-and-automated-test/ta-p/3455615",
+    "date": "2025-11",
+    "topic": "ReleaseOps",
+    "tags": [
+      "releaseops",
+      "atf",
+      "platform-academy"
+    ],
+    "views": 549,
+    "summary": "Platform Academy session showing how ReleaseOps uses ATF results as a gate, so a change cannot reach production until its tests pass."
+  },
+  {
+    "title": "How to use ReleaseOps with an Update Set to deploy a new app scope",
+    "url": "https://www.servicenow.com/community/app-engine-blog/how-to-use-releaseops-with-an-update-set-to-deploy-a-new-app/ba-p/3497267",
+    "date": "",
+    "topic": "ReleaseOps",
+    "tags": [
+      "releaseops",
+      "update-sets",
+      "video"
+    ],
+    "summary": "Video walkthrough of deploying a brand-new application scope through ReleaseOps when the source of truth is an update set."
+  },
+  {
+    "title": "Unlocking Developer Superpowers: Now Assist for Code",
+    "url": "https://www.servicenow.com/community/servicenow-ai-platform-articles/unlocking-developer-superpowers-now-assist-for-code-platform/ta-p/3390822",
+    "date": "2025-09-25",
+    "topic": "AI Development",
+    "tags": [
+      "now-assist",
+      "ai",
+      "platform-academy"
+    ],
+    "summary": "Platform Academy session on generating, explaining and refining ServiceNow code with Now Assist, and where it fits in a developer's day."
+  }
+]

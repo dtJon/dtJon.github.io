@@ -1,0 +1,16 @@
+---
+import talks from '../data/talks.json';
+---
+<section class="talks dark band" id="talks">
+  <div class="in">
+    <div class="lead">
+      <h2>I ran the Fluent, IDE and SDK Office Hours</h2>
+      <p>A recurring live series in 2024 and 2025 where developers brought real problems with Fluent, the ServiceNow IDE and the SDK and worked through them on screen. Alongside it: Platform Academy sessions, labs at Knowledge and CreatorCon, and a podcast guest spot.</p>
+      <a class="btn" href="https://www.servicenow.com/community/user/viewprofilepage/user-id/383628">Community profile</a>
+    </div>
+    <div class="tl" id="tl">{talks.map((t) => {
+      const Tag = t.url ? 'a' : 'div';
+      return <Tag href={t.url || undefined}><span>{t.when}</span><div style="display:block;padding:0;border:0"><b>{t.title}</b><em>{t.detail}</em></div></Tag>;
+    })}</div>
+  </div>
+</section>

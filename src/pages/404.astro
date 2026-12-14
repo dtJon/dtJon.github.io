@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+<Layout title="Page not found | Jon Lind" description="This page does not exist on Jon Lind's site." noindex>
+  <Nav prefix="/" />
+  <main class="hero band lost">
+    <div class="in">
+      <h1>404</h1>
+      <p class="role">Page not found.</p>
+      <div class="links"><a class="btn solid" href="/">Back to the home page</a></div>
+    </div>
+  </main>
+  <Footer />
+</Layout>
