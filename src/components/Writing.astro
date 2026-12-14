@@ -38,7 +38,7 @@ const fmt = (date: string) => {
     <div class="list" id="list">{rows.map((a) => (
       <a class="row" href={a.url} data-topic={a.topic}><time>{fmt(a.date)}</time><div><h3>{a.title}{a.featured && <span class="badge">Featured</span>}</h3><p>{a.summary}</p><div class="t">{a.tags.map((g) => <span>{g}</span>)}{a.repo && <span>has repo</span>}</div></div><div class="v">{a.views && num(a.views)}{a.views && <small>views</small>}</div></a>
     ))}</div>
-    <p class="note">Showing the posts catalogued so far. The full set of 63 posts is still being collected.</p>
+    <p class="note">A selection of my posts. The rest are on my <a href="https://www.servicenow.com/community/user/viewprofilepage/user-id/383628">ServiceNow Community profile</a>.</p>
   </div>
 </section>
 
