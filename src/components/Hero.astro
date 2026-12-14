@@ -16,7 +16,7 @@ import stops from '../data/stops.json';
       <circle cx="300" cy="260" r="190" fill="none" stroke="#fff" stroke-width="14"/>
       <path d="M300 112 A148 148 0 0 1 448 260" fill="none" stroke="#e3b23c" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round" marker-end="url(#ah)"/>
       <path d="M300 408 A148 148 0 0 1 152 260" fill="none" stroke="#e3b23c" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round" marker-end="url(#ah)"/>
-      <text x="300" y="252" text-anchor="middle" style="font:700 46px Fraunces,Georgia,serif;fill:#e3b23c">SDLC</text>
+      <text x="300" y="252" text-anchor="middle" style="font:400 46px var(--display);fill:#e3b23c">SDLC</text>
       <text x="300" y="284" text-anchor="middle" class="sb" style="font-size:15px">idea to production, and around again</text>
       <g id="stops">{stops.map((p) => (
         <a href={p.href}><circle cx={p.x} cy={p.y} r="17" fill="#fff" stroke="#004225" stroke-width="7"/><text class="st" x={p.labelX} y={p.labelY} text-anchor={p.anchor}>{p.name}</text><text class="sb" x={p.labelX} y={p.labelY + 20} text-anchor={p.anchor}>{p.subtitle}</text></a>
