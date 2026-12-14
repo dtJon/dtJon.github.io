@@ -1,0 +1,9 @@
+---
+import stats from '../data/stats.json';
+---
+<section class="stats band" aria-label="At a glance">
+  <div class="in" id="stats">{stats.map((s) => (
+    <div class="stat"><strong>{s.value}<i>{s.suffix}</i></strong><span>{s.label}</span></div>
+  ))}</div>
+  <div class="in honors"><span>Product Manager of the Quarter, Q4 2025</span><span>Solution Consultant Rookie of the Year, 2020</span><span>Coached three hackathon teams to top-two finishes</span></div>
+</section>

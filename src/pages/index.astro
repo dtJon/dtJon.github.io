@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import Stats from '../components/Stats.astro';
+import Story from '../components/Story.astro';
+import HowIWork from '../components/HowIWork.astro';
+import Built from '../components/Built.astro';
+import Solutions from '../components/Solutions.astro';
+import Writing from '../components/Writing.astro';
+import Talks from '../components/Talks.astro';
+import Career from '../components/Career.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Jon Lind',
+  url: Astro.site!.href,
+  jobTitle: 'Principal Outbound PM, AI Development and SDK',
+  worksFor: { '@type': 'Organization', name: 'ServiceNow' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Denver', addressRegion: 'CO', addressCountry: 'US' },
+  sameAs: [
+    'https://www.linkedin.com/in/jonthearchitect/',
+    'https://github.com/jon-lind-sn',
+    'https://github.com/dtJon',
+    'https://www.servicenow.com/community/user/viewprofilepage/user-id/383628',
+  ],
+};
+---
+<Layout
+  title="Jon Lind | Developer, architect and product manager"
+  description="Jon Lind is a developer, architect and product manager who listens to customers and builds what helps them succeed: ServiceNow developer tooling, open-source solutions, and apps built for the love of it."
+>
+  <script is:inline type="application/ld+json" slot="head" set:html={JSON.stringify(person)} />
+  <Nav />
+  <Hero />
+  <Stats />
+  <Story />
+  <HowIWork />
+  <Built />
+  <Solutions />
+  <Writing />
+  <Talks />
+  <Career />
+  <Contact />
+  <Footer />
+</Layout>

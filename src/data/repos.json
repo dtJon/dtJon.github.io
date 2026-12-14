@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "update-set-cicd",
+    "description": "An npm library that moves update sets between instances, built on the Now SDK and the standard CI/CD API."
+  },
+  {
+    "repo": "dev-passport-brazil",
+    "description": "GitHub Actions, Now SDK and App Repo pipeline with pull-request validation and ATF suites."
+  },
+  {
+    "repo": "atf-adder",
+    "description": "Adds existing ATF tests and suites, with their dependencies, to the current update set."
+  },
+  {
+    "repo": "now-sdk-cicd-demo",
+    "description": "A tiny Fluent app with a curl-based pipeline that uses tightly scoped OAuth client credentials."
+  },
+  {
+    "repo": "sn-community-events-mcp",
+    "description": "An MCP server that finds ServiceNow Community events by date range for Claude, with CSV export."
+  },
+  {
+    "repo": "fluent-tools",
+    "description": "Small helpers for Fluent and ES modules, such as a related list that shows which modules a script requires."
+  }
+]

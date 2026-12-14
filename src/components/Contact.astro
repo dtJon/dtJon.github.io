@@ -1,0 +1,27 @@
+<section class="contact band" id="contact">
+  <div class="in">
+    <div><h2>Get in touch</h2><p>For speaking, collaboration, or a question about building and shipping software on ServiceNow. Based in Denver, Colorado.</p></div>
+    <div>
+      <div class="mail" id="mail">jon.lind at gmail</div>
+      <div class="links"><button class="btn solid" id="copy" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/jonthearchitect/">LinkedIn</a><a class="btn" href="https://github.com/jon-lind-sn">GitHub</a></div>
+      <p id="copied" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<noscript><style>#copy{display:none}</style></noscript>
+
+<script>
+  // Assembled here so the address never appears in the page's HTML.
+  const addr = ['jon.lind', 'gmail.com'].join('@');
+  document.getElementById('mail')!.textContent = addr;
+  document.getElementById('copy')!.addEventListener('click', async () => {
+    const out = document.getElementById('copied')!;
+    try {
+      await navigator.clipboard.writeText(addr);
+      out.textContent = 'Copied to clipboard.';
+    } catch {
+      out.textContent = 'Copy blocked here. Select the address above instead.';
+    }
+  });
+</script>

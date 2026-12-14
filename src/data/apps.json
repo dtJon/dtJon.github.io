@@ -1,0 +1,16 @@
+[
+  {
+    "repo": "bulk-store-app-converter",
+    "title": "Bulk App Clone Assistant",
+    "description": "Gets company apps safely through an instance clone: publishes development work to the App Repo before the clone, then upgrades and converts apps back afterwards. Cut post-clone rework from days to minutes.",
+    "image": "/img/bulk-clone.jpg",
+    "imageAlt": "The Before Clone tab listing development apps and their App Repo status"
+  },
+  {
+    "repo": "servicenow-poc",
+    "title": "ServiceNow POC generator",
+    "description": "A Claude Code skill that turns a plain-English idea into a live scoped app. It infers a data model, shows an editable mockup, then builds and deploys with the Now SDK after an explicit yes.",
+    "image": "/img/poc-mockup.jpg",
+    "imageAlt": "A generated mockup of an NDA Requests app with a right-click menu to change a field"
+  }
+]

@@ -1,3 +1,0 @@
-<a href='#companies/<%= id %>'>
-    <p class="list-item"><%= Name %></p>
-</a>

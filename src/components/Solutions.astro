@@ -1,0 +1,16 @@
+---
+import apps from '../data/apps.json';
+import repos from '../data/repos.json';
+const gh = 'https://github.com/jon-lind-sn/';
+---
+<section class="band" id="tools">
+  <div class="in">
+    <div class="head"><h2>Solutions I share</h2><p>When a customer hits a problem, my instinct is to solve it in the open so everyone can use the fix. These repos help people run more complex processes with the tools they already have, and some bridge a gap until the product catches up.</p></div>
+    <div class="apps" id="apps">{apps.map((a) => (
+      <a class="app" href={gh + a.repo}><img src={a.image} alt={a.imageAlt} loading="lazy" /><div><h3>{a.title}</h3><p>{a.description}</p><span class="m">jon-lind-sn/{a.repo}</span></div></a>
+    ))}</div>
+    <div class="repos" id="repos">{repos.map((r) => (
+      <a class="repo" href={gh + r.repo}><code>{r.repo}</code><p>{r.description}</p></a>
+    ))}</div>
+  </div>
+</section>

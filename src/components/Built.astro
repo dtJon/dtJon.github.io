@@ -1,0 +1,23 @@
+---
+import personal from '../data/personal.json';
+---
+<section class="fun dark band" id="built">
+  <div class="in">
+    <div>
+      <span class="k">Built with a friend</span>
+      <h2>Lightning Proximity Alert</h2>
+      <p class="d">A friend of mine, a weather nerd who had just lost his job, had an idea: an app that does more than show where lightning strikes. It tells you when to take cover and follows the National Weather Service (NWS) guidance on when it is safe to go back out, so you don't have to track it all in your head. We put together a small team and built it, back end to front end.</p>
+      <ul>
+        <li>AWS pipeline that receives and processes dense GRIB2 lightning data and loads it into DynamoDB</li>
+        <li>React Native app for iOS and Android that tracks storms around you</li>
+        <li>Location sharing and geofencing, so a phone is notified when a storm moves into its area without constant polling</li>
+        <li>It worked, and my friend went on to a job at a major weather app company</li>
+      </ul>
+      <div class="links"><a class="btn solid" href="https://github.com/dtJon/lightning-proximity-alert">See the code</a></div>
+    </div>
+    <figure class="shot" style="margin:0"><img src="/img/lightning-stages.jpg" alt="Four phone screens: All Clear, Prepare to Shelter, Shelter Immediately with a 28:47 countdown, and All Clear again" width="1400" height="786"><figcaption>A storm passing over Denver, from all clear to shelter and back</figcaption></figure>
+  </div>
+  <div class="in also" id="also">{personal.map((a) => (
+    <a href={`https://github.com/dtJon/${a.repo}`}><b>{a.title}</b><span>{a.description}</span></a>
+  ))}</div>
+</section>
