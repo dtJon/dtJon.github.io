@@ -59,7 +59,7 @@ Talks appear in file order. Use `"url": ""` if there is nothing to link to.
 | `apps.json` | Large cards with a screenshot. Put the image in `public/img/` and set `image` to `/img/name.jpg`. |
 | `personal.json` | Personal projects, under `github.com/dtJon` |
 | `jobs.json` | Career timeline. `start` and `end` are decimal years, `"end": null` means current, and `kind` is `product`, `consulting` or `engineering`. |
-| `stats.json` | The four large numbers |
+| `stats.json` | The two large numbers |
 | `stops.json` | Stops on the SDLC loop, with their positions in the drawing |
 
 The rest of the wording is in `src/components/`, one file per section. Colors and styles are in `src/styles/global.css`.
