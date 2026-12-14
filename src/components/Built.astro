@@ -1,5 +1,6 @@
 ---
 import personal from '../data/personal.json';
+import site from '../data/site.json';
 ---
 <section class="fun dark band" id="built">
   <div class="in">
@@ -17,7 +18,9 @@ import personal from '../data/personal.json';
     </div>
     <figure class="shot" style="margin:0"><img src="/img/lightning-stages.jpg" alt="Four phone screens: All Clear, Prepare to Shelter, Shelter Immediately with a 28:47 countdown, and All Clear again" width="1400" height="786"><figcaption>A storm passing over Denver, from all clear to shelter and back</figcaption></figure>
   </div>
-  <div class="in also" id="also">{personal.map((a) => (
-    <a href={`https://github.com/dtJon/${a.repo}`}><b>{a.title}</b><span>{a.description}</span></a>
-  ))}</div>
+  {site.showMoreProjects && (
+    <div class="in also" id="also">{personal.map((a) => (
+      <a href={`https://github.com/dtJon/${a.repo}`}><b>{a.title}</b><span>{a.description}</span></a>
+    ))}</div>
+  )}
 </section>
