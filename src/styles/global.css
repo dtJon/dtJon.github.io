@@ -37,15 +37,16 @@ nav a:hover{color:var(--gold)}
 .loop .sb{font-size:14px;fill:rgba(255,255,255,.75)}
 .loop a:hover .st{fill:var(--gold)}
 @media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}}
-.stats .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.5fr)}
 .stat{padding:0 20px;border-left:1px solid var(--rule)}
 .stat:first-child{border-left:0;padding-left:0}
 .stat strong{display:block;font:400 clamp(46px,6vw,80px)/1 var(--display);color:var(--link)}
 .stat strong i{font-style:normal;color:var(--gold)}
 .stat span{display:block;margin-top:12px;color:var(--mute);max-width:24ch;font-size:15px}
-.honors{margin-top:36px;padding-top:22px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:8px 32px;font-size:15px;font-weight:500}
-.honors span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gold);margin-right:10px}
-@media(max-width:760px){.stats .in{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.stat:nth-child(3){border-left:0;padding-left:0}}
+.honors{list-style:none;margin:0;padding:6px 0 6px 32px;border-left:1px solid var(--rule);display:grid;align-content:center;gap:12px;font-size:16px;font-weight:500}
+.honors li{position:relative;padding-left:21px}
+.honors li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+@media(max-width:860px){.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}.honors{grid-column:1/-1;margin-top:28px;padding:22px 0 0;border-left:0;border-top:1px solid var(--rule)}}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
 .head p{color:var(--mute);max-width:48ch}
 .dark .head p{color:rgba(255,255,255,.78)}
@@ -106,6 +107,7 @@ nav a:hover{color:var(--gold)}
 @media(max-width:700px){.row{grid-template-columns:minmax(0,1fr);gap:6px}.row .v{text-align:left}.row .v small{display:inline;margin-left:6px}}
 .talks .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px)}
 .talks .lead p{margin-top:20px;color:rgba(255,255,255,.82);max-width:44ch}
+.talks .lead p a{color:var(--gold);text-underline-offset:3px}
 .talks .lead .btn{margin-top:24px}
 .tl{border-top:1px solid rgba(255,255,255,.5)}
 .tl a,.tl>div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;padding:17px 0;border-bottom:1px solid rgba(255,255,255,.16);text-decoration:none}

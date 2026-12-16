@@ -95,31 +95,6 @@
     "summary": "Diagnoses why an \"at or after\" date condition stopped filtering a Visual Task Board, and the workaround that restores it."
   },
   {
-    "title": "Quality Gates in Action using ReleaseOps and ATF",
-    "url": "https://www.servicenow.com/community/servicenow-ai-platform-articles/quality-gates-in-action-using-releaseops-and-automated-test/ta-p/3455615",
-    "date": "2025-11",
-    "topic": "ReleaseOps",
-    "tags": [
-      "releaseops",
-      "atf",
-      "platform-academy"
-    ],
-    "views": 549,
-    "summary": "Platform Academy session showing how ReleaseOps uses ATF results as a gate, so a change cannot reach production until its tests pass."
-  },
-  {
-    "title": "How to use ReleaseOps with an Update Set to deploy a new app scope",
-    "url": "https://www.servicenow.com/community/app-engine-blog/how-to-use-releaseops-with-an-update-set-to-deploy-a-new-app/ba-p/3497267",
-    "date": "",
-    "topic": "ReleaseOps",
-    "tags": [
-      "releaseops",
-      "update-sets",
-      "video"
-    ],
-    "summary": "Video walkthrough of deploying a brand-new application scope through ReleaseOps when the source of truth is an update set."
-  },
-  {
     "title": "Unlocking Developer Superpowers: Now Assist for Code",
     "url": "https://www.servicenow.com/community/servicenow-ai-platform-articles/unlocking-developer-superpowers-now-assist-for-code-platform/ta-p/3390822",
     "date": "2025-09-25",

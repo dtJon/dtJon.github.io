@@ -41,8 +41,8 @@
   },
   {
     "name": "Release",
-    "subtitle": "ReleaseOps quality gates",
-    "href": "https://www.servicenow.com/community/servicenow-ai-platform-articles/quality-gates-in-action-using-releaseops-and-automated-test/ta-p/3455615",
+    "subtitle": "GitHub Actions and CI/CD",
+    "href": "https://www.servicenow.com/community/app-engine-blog/setting-up-ci-cd-with-github-actions-now-sdk-and-app-repo/ba-p/3599417",
     "x": 135,
     "y": 355,
     "labelX": 109,
@@ -51,7 +51,7 @@
   },
   {
     "name": "Operate",
-    "subtitle": "CI/CD and clone tooling",
+    "subtitle": "Clone tooling",
     "href": "https://github.com/jon-lind-sn/bulk-store-app-converter",
     "x": 135,
     "y": 165,
