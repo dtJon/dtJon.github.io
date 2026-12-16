@@ -28,7 +28,7 @@ const fmt = (date: string) => {
 ---
 <section class="sn band" id="writing">
   <div class="in">
-    <div class="head"><h2>Writing</h2><p>Tutorials and field notes from the ServiceNow Community. Each entry is a short summary with a link to the original post.</p></div>
+    <div class="head"><h2>Writing</h2></div>
     <div class="feat" id="feat" style="margin-bottom:48px">{all.filter((a) => a.featured).map((a) => (
       <a class="fc" href={a.url}><span class="k">{a.topic}</span><h3>{a.title}</h3><p>{a.summary}</p><span class="m"><span>{a.views && `${num(a.views)} views`}</span><span>{a.repo ? 'Post and repo' : 'Read the post'}</span></span></a>
     ))}</div>
