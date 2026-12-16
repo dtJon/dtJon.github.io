@@ -83,18 +83,6 @@
     "summary": "After an app moves to Fluent and modern Git, the familiar Studio pull behaves differently. Here is the sequence that brings the instance back in line with the repo."
   },
   {
-    "title": "\"At or after\" filter stopped working on VTB",
-    "url": "https://www.servicenow.com/community/sysadmin-forum/quot-at-or-after-quot-filter-stopped-working-on-vtb/td-p/3620782",
-    "date": "2026-11-12",
-    "topic": "Admin Tips",
-    "tags": [
-      "vtb",
-      "filters"
-    ],
-    "views": 614,
-    "summary": "Diagnoses why an \"at or after\" date condition stopped filtering a Visual Task Board, and the workaround that restores it."
-  },
-  {
     "title": "Unlocking Developer Superpowers: Now Assist for Code",
     "url": "https://www.servicenow.com/community/servicenow-ai-platform-articles/unlocking-developer-superpowers-now-assist-for-code-platform/ta-p/3390822",
     "date": "2025-09-25",
